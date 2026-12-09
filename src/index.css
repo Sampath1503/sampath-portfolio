@@ -1,0 +1,136 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: 'Google Sans', 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Google Sans Text', 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Google / Material Light Surface & Ink Tokens */
+  --bg-page: #ffffff;
+  --bg-tonal: #f8f9fa;
+  --bg-tonal-alt: #f1f3f4;
+  --bg-card: #ffffff;
+  --bg-card-hover: #ffffff;
+  --bg-accent-soft: #e8f0fe;
+  --bg-green-soft: #e6f4ea;
+  --bg-yellow-soft: #fef7e0;
+  --bg-red-soft: #fce8e6;
+
+  --ink: #1f1f1f;
+  --ink-strong: #202124;
+  --muted: #444746;
+  --subtle: #5f6368;
+  --border: #dadce0;
+  --border-subtle: #e8eaed;
+  --border-hover: #aecbfa;
+
+  /* Google Brand & Semantic Accents */
+  --google-blue: #4285f4;
+  --google-green: #34a853;
+  --google-yellow: #fbbc05;
+  --google-red: #ea4335;
+
+  --primary: #1a73e8;
+  --primary-hover: #1557b0;
+  --on-primary: #ffffff;
+  --primary-soft-ink: #174ea6;
+  --green-ink: #137333;
+  --yellow-ink: #b06000;
+  --red-ink: #c5221f;
+
+  --header-bg: rgba(255, 255, 255, 0.9);
+  --backdrop: rgba(32, 33, 36, 0.56);
+  --shadow-sm: 0 1px 2px rgba(60, 64, 67, 0.08), 0 1px 3px 1px rgba(60, 64, 67, 0.04);
+  --shadow-md: 0 4px 14px rgba(60, 64, 67, 0.1), 0 1px 3px rgba(60, 64, 67, 0.06);
+  --shadow-dialog: 0 24px 64px rgba(32, 33, 36, 0.24);
+
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--bg-page);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  scroll-behavior: smooth;
+}
+
+.theme-dark {
+  /* Google / Material Dark Charcoal Tokens */
+  --bg-page: #131314;
+  --bg-tonal: #1e1f20;
+  --bg-tonal-alt: #282a2c;
+  --bg-card: #1e1f20;
+  --bg-card-hover: #252729;
+  --bg-accent-soft: rgba(138, 180, 248, 0.14);
+  --bg-green-soft: rgba(129, 201, 149, 0.14);
+  --bg-yellow-soft: rgba(253, 214, 99, 0.14);
+  --bg-red-soft: rgba(242, 139, 130, 0.14);
+
+  --ink: #e3e3e3;
+  --ink-strong: #e8eaed;
+  --muted: #c4c7c5;
+  --subtle: #9aa0a6;
+  --border: #3c4043;
+  --border-subtle: #2c2e30;
+  --border-hover: #8ab4f8;
+
+  --primary: #8ab4f8;
+  --primary-hover: #aecbfa;
+  --on-primary: #062e6f;
+  --primary-soft-ink: #a8c7fa;
+  --green-ink: #81c995;
+  --yellow-ink: #fdd663;
+  --red-ink: #f28b82;
+
+  --header-bg: rgba(19, 19, 20, 0.9);
+  --backdrop: rgba(0, 0, 0, 0.72);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.34);
+  --shadow-dialog: 0 24px 72px rgba(0, 0, 0, 0.56);
+
+  color: var(--ink);
+  background: var(--bg-page);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  color: var(--ink);
+  background: var(--bg-page);
+}
+
+body.dialog-open {
+  overflow: hidden;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  background: var(--bg-accent-soft);
+  color: var(--primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--google-blue);
+  outline-offset: 3px;
+}
